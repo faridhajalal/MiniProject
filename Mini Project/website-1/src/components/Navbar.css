@@ -1,0 +1,108 @@
+/* ── NAVBAR ── */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: #fff;
+  border-bottom: 1.5px solid #ead9cb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  height: 62px;
+  box-shadow: 0 2px 12px rgba(200,84,30,0.08);
+}
+
+.navbar-brand {
+  font-size: 18px;
+  font-weight: 700;
+  color: #c8541e;
+  letter-spacing: -0.3px;
+  text-decoration: none;
+}
+.navbar-brand:hover { color: #a8401a; }
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navbar-greeting {
+  font-size: 13px;
+  color: #7a5c48;
+  font-weight: 500;
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+.nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #7a5c48;
+  padding: 6px 14px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all .2s;
+}
+.nav-link:hover {
+  background: #fde8dc;
+  color: #c8541e;
+}
+
+/* CART ICON with badge */
+.nav-cart {
+  position: relative;
+  font-size: 22px;
+  padding: 6px 10px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: background .2s;
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+.nav-cart:hover { background: #fde8dc; }
+
+.cart-badge {
+  position: absolute;
+  top: 0px;
+  right: 2px;
+  background: #c8541e;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  line-height: 1;
+}
+
+.logout-btn {
+  margin-left: 8px;
+  background: none;
+  border: 1.5px solid #ead9cb;
+  color: #c8541e;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all .2s;
+}
+.logout-btn:hover {
+  background: #fde8dc;
+  border-color: #c8541e;
+}
+
+@media (max-width: 600px) {
+  .navbar { padding: 0 16px; }
+  .navbar-greeting { display: none; }
+  .nav-link { padding: 6px 10px; font-size: 13px; }
+  .logout-btn { padding: 6px 12px; }
+}
